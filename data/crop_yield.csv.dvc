@@ -1,5 +1,5 @@
 outs:
-- md5: 5157b7751f1a3f54dd3ce86725b05413
-  size: 38
+- md5: 4d0860c278dccea394e745a4ebd310cb
+  size: 47
   hash: md5
   path: crop_yield.csv
